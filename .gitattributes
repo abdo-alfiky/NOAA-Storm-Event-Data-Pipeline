@@ -1,0 +1,9 @@
+# Shell scripts must always use LF
+*.sh text eol=lf
+
+# Force LF for these files too
+.gitignore text eol=lf
+*.md text eol=lf
+
+# Let Git auto-detect everything else
+* text=auto

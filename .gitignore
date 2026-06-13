@@ -1,0 +1,31 @@
+# Ignore all downloaded and processed data
+data/
+
+# Spatial data formats
+*.tif
+*.geotiff
+*.shp
+*.dbf
+*.shx
+*.prj
+*.gpkg
+*.zip
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Editor noise
+.vscode/
+.idea/
+*.swp
+
+# Python (in case students experiment)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Credentials & config
+.env
+*.key
