@@ -4,7 +4,7 @@ A one-command pipeline that downloads a year of NOAA Storm Events data, converts
 
 ## What it does
 
-`pipeline.sh` takes a year (default: 2024), pulls the raw `details` file from NOAA's public archive, decompresses it, and converts it to a single GeoParquet file at `data/processed/storms_{YEAR}.parquet`.
+`pipeline.sh` takes a year, pulls the raw `details` file from NOAA's public archive, decompresses it, and converts it to a single GeoParquet file at `data/processed/storms_{YEAR}.parquet`.
 
 Total runtime: about 90 seconds for a typical year on a home internet connection.
 
@@ -19,8 +19,8 @@ Total runtime: about 90 seconds for a typical year on a home internet connection
 Requires GDAL (for `ogr2ogr`) and standard Unix utilities (`curl`, `gunzip`).
 
 ```bash
-git clone https://github.com/{your-username}/noaa-storms-pipeline.git
-cd noaa-storms-pipeline
+git clone https://github.com/abdo-alfiky/NOAA-Storm-Event-Data-Pipeline.git
+cd NOAA-Storm-Event-Data-Pipeline
 chmod +x pipeline.sh
 ./pipeline.sh
 ```
@@ -33,7 +33,10 @@ To run for a specific year:
 
 ## What I learned
 
-[Two or three sentences. Be specific. What was harder than expected? What would you do differently? This is the part hiring managers actually read.]
+- Initializing the system and the repo
+- creating the main automation structure
+- understanding the structure of the NOAA storm events csv data and creating the scheme for the automation
+- autumating the script to allow pulling multiple years all at once and storing each storm event year record in its own Geoparquet file.
 
 ## Stack
 

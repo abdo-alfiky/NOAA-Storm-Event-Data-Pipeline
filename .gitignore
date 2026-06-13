@@ -10,6 +10,9 @@ data/
 *.prj
 *.gpkg
 *.zip
+*.csv
+*.csv.gz
+*.parquet
 
 # OS noise
 .DS_Store
